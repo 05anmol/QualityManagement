@@ -1,0 +1,11 @@
+C:\Personal\QualityManagement\src\QualityManagement.Shared\bin\Debug\net8.0\QualityManagement.Shared.deps.json
+C:\Personal\QualityManagement\src\QualityManagement.Shared\bin\Debug\net8.0\QualityManagement.Shared.dll
+C:\Personal\QualityManagement\src\QualityManagement.Shared\bin\Debug\net8.0\QualityManagement.Shared.pdb
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\QualityManagement.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\QualityManagement.Shared.AssemblyInfoInputs.cache
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\QualityManagement.Shared.AssemblyInfo.cs
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\QualityManagement.Shared.csproj.CoreCompileInputs.cache
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\QualityManagement.Shared.dll
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\refint\QualityManagement.Shared.dll
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\QualityManagement.Shared.pdb
+C:\Personal\QualityManagement\src\QualityManagement.Shared\obj\Debug\net8.0\ref\QualityManagement.Shared.dll

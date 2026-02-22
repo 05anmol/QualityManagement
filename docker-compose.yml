@@ -1,0 +1,80 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: quality-postgres
+    ports:
+      - "5433:5432"
+    environment:
+      POSTGRES_DB: qualitydb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: src/QualityManagement.API/Dockerfile
+      # Build an image using this Dockerfile
+    container_name: quality-api
+    ports:
+      - "8085:8080"
+    depends_on:
+      - postgres
+    # → Start DB first, then API
+
+volumes:
+  pgdata:
+# Dockerfile = Instructions to build an image
+# For your API, Dockerfile says:
+# Use .NET runtime
+# Copy source code
+# Build it
+# Run it
+
+# Docker
+#  ├── API container
+#  │    └── Runs your .NET API
+#  └── Postgres container
+#       └── Runs PostgreSQL
+
+# Why We Need docker-compose (VERY IMPORTANT)
+# Running one container is easy.
+# Running multiple containers together is hard.
+
+# Your app needs:
+# API
+# Database
+# docker-compose solves this.
+# docker-compose = Orchestrator for local containers
+# It answers:
+# What services run?
+# How they talk?
+# Which ports?
+# Which environment variables?
+
+# volumes:
+# → Persist DB data
+# → Container can die, data survives
+
+# What Happens When You Run: docker-compose up --build
+# Docker reads docker-compose.yml
+# Builds API image using Dockerfile
+# Pulls postgres image
+# Creates private network
+# Starts postgres container
+# Starts api container
+# API connects to DB via postgres:5432
+
+# Your Laptop
+#  └── Docker
+#       ├── Network
+#       │    ├── postgres
+#       │    └── api
+#       └── Volumes
+#            └── pgdata
+
+# Everything isolated.
+# Nothing touches Windows directly.

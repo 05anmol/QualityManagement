@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "jpuTfHuYKXnX4UeajHYeK6YpcPyH1cSFLLBYqNgYKfA=",
+  "Source": "QualityManagement.API",
+  "BasePath": "_content/QualityManagement.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

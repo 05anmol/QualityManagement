@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\QualityManagement.API.props" />
+</Project>

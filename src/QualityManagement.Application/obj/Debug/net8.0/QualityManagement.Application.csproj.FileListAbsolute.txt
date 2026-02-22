@@ -1,0 +1,15 @@
+C:\Personal\QualityManagement\src\QualityManagement.Application\bin\Debug\net8.0\QualityManagement.Application.deps.json
+C:\Personal\QualityManagement\src\QualityManagement.Application\bin\Debug\net8.0\QualityManagement.Application.dll
+C:\Personal\QualityManagement\src\QualityManagement.Application\bin\Debug\net8.0\QualityManagement.Application.pdb
+C:\Personal\QualityManagement\src\QualityManagement.Application\bin\Debug\net8.0\QualityManagement.Domain.dll
+C:\Personal\QualityManagement\src\QualityManagement.Application\bin\Debug\net8.0\QualityManagement.Domain.pdb
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityManagement.Application.csproj.AssemblyReference.cache
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityManagement.Application.AssemblyInfoInputs.cache
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityManagement.Application.AssemblyInfo.cs
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityManagement.Application.csproj.CoreCompileInputs.cache
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityM.29872ECB.Up2Date
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityManagement.Application.dll
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\refint\QualityManagement.Application.dll
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\QualityManagement.Application.pdb
+C:\Personal\QualityManagement\src\QualityManagement.Application\obj\Debug\net8.0\ref\QualityManagement.Application.dll
